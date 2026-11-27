@@ -27,6 +27,7 @@ Apps, projects, hacks, exploits and homebrews!
   - [ZigStation2](https://github.com/FalsePattern/ZigStation2) - Compile your PS2 Homebrews with the [Zig](https://github.com/ziglang/zig) Programming Language
   - [PS2Recomp](https://github.com/ran-j/PS2Recomp) - Tool to statically recompile PS2 ELF bins into C++ code that can be compiled for any modern platform
   - [PS2DEV](https://github.com/ps2dev/ps2dev) - Docker image with a complete, ready-to-use PS2 development toolchain
+  - [PS2BUILD](https://github.com/ps2build/ps2build) - Modern PS2 homebrew development
 
 - Emulators
   - [PCSX2](https://github.com/PCSX2/pcsx2)
