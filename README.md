@@ -33,6 +33,7 @@ Apps, projects, hacks, exploits and homebrews!
   - [PCSX2](https://github.com/PCSX2/pcsx2)
   - [DobieStation](https://github.com/PSI-Rockin/DobieStation)
   - [Neutrino](https://github.com/rickgaiser/neutrino) - PS2 device emulator
+  - [Pomegranate](https://github.com/0x000NULL/pomegranate) - PS2 emulator for Windows and Linux, written from scratch in C++20; needs no BIOS dump (the EE and IOP kernels and rom0 modules are emulated at a high level)
 
 - Networking Tools
   - [Homebrew Downloader](https://github.com/Veritas83/VTSPS2-HBDL)
