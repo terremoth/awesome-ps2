@@ -53,6 +53,7 @@ Apps, projects, hacks, exploits and homebrews!
   - [PS2 DevTools](https://github.com/PS2HomeDeveloper/PS2-DevTools) - A collection of tools and utilities for PlayStation 2 development, asset conversion, inspection, resource management, and more.
   - [PS2 Model Tool](https://github.com/PS2HomeDeveloper/ps2-model-tool) - Cross-platform command-line tool for converting 3D models into compact PlayStation 2 runtime resources.
   - [PS2 TIM2 Tool](https://github.com/PS2HomeDeveloper/ps2-tim2-tool) - Convert images to/from PS2 TIM2 textures, with CLUT, swizzle and mipmap support; also inspects, verifies and diffs .tm2 files
+  - [ps2-bios-hash-registry](https://github.com/p2-bios/ps2-bios-hash-registry) - MIT-licensed SHA-256/CRC32/MD5 checksum registry and zero-dependency Python CLI verifier for PlayStation 2 BIOS files (paired with free browser [BIOS Inspector](https://p2bios.com/tools/bios-inspector) & [PCSX2 Log Debugger](https://p2bios.com/tools/log-debugger)).
 
 - Cheating/Code breaking
   - [CheatDevice](https://github.com/root670/CheatDevicePS2)
